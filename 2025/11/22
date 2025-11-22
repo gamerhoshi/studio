@@ -1,0 +1,20 @@
+/00_meta/
+  README.md              # 私密说明：练习规则、保密声明
+  agent_prompt_templates.md  # 常用 GPT prompts 存放
+/01_ideas/
+  idea_YYYYMMDD.md       # 每条灵感一个文件（时间戳）
+/02_sets_draft/
+  set_draft_001.md       # 曲单、情绪线、BPM、过渡备注
+/audio_clips/
+  clip_YYYYMMDD_01.mp3   # 小片段（10-30s），可上传
+/03_practice_logs/
+  practice_YYYYMMDD.md   # 每次练习的记录（模板见下）
+/04_learning/
+  skills_checklist.md    # 技能点与当前状态
+  exercises.md           # 练习题库
+/05_outputs/
+  final_set_YYYYMMDD.md  # 成品说明（只公开成品）
+/06_videos/
+  video_assets.md        # 视频脚本、素材说明（成品发布前）
+journal.md               # 每周/每日总览与感受
+todo.md                  # Agent 生成的任务清单（未完成项）
